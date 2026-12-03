@@ -1,0 +1,6 @@
+{
+  "id": "deposit",
+  "action": "cash",
+  "currency": "USD",
+  "amount": "1000"
+}
